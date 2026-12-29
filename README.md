@@ -88,7 +88,7 @@ coreai_program = converter.to_coreai()
 
 ```bash
 uv sync --extra docs
-uv run jupyter-book build docs/
+uv run sphinx-build -b html docs docs/_build/html
 open docs/_build/html/index.html
 ```
 
